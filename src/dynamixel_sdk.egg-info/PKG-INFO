@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: dynamixel-sdk
+Version: 4.0.3
+Summary: Dynamixel SDK 4. python package
+Home-page: https://github.com/ROBOTIS-GIT/DynamixelSDK
+Author: Leon Jung, Wonho Yun, Hyungyu Kim
+Author-email: rwjung@robotis.com, ywh@robotis.com, kimhg@robotis.com
+License: Apache 2.0
+Platform: UNKNOWN
+
+Description is available at http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_sdk/overview/
+
